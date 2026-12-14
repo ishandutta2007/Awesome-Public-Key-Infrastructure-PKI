@@ -144,7 +144,7 @@
 
   <!-- Subtitle -->
   <text x="200" y="150" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', 'Monospace'" font-size="16" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
-    Public Key Infrastructure & Certificate Authority Ecosystem
+    Public Key Infrastructure &amp; Certificate Authority Ecosystem
   </text>
 
   <!-- Badge row -->
