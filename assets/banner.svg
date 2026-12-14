@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for title -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff">
+        <animate attributeName="offset" values="-1;1;-1" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#a371f7">
+        <animate attributeName="offset" values="-1;1;-1" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#f78166">
+        <animate attributeName="offset" values="-1;1;-1" dur="4s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Subtitle gradient -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+
+    <!-- Animated grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(88,166,255,0.08)" stroke-width="1"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;40,40;0,0" dur="20s" repeatCount="indefinite"/>
+    </pattern>
+
+    <!-- Floating particles -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Pulse animation for key icon -->
+    <style>
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.8; }
+        50% { transform: scale(1.1); opacity: 1; }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes rotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes shimmer {
+        0% { background-position: -200% center; }
+        100% { background-position: 200% center; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Animated grid overlay -->
+  <rect width="1200" height="280" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Decorative geometric shapes with animation -->
+  <g opacity="0.15">
+    <circle cx="150" cy="80" r="60" fill="#58a6ff">
+      <animate attributeName="r" values="60;80;60" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.05;0.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="200" r="80" fill="#a371f7">
+      <animate attributeName="r" values="80;100;80" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.05;0.15" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="50" y="180" width="40" height="40" fill="#f78166" rx="8">
+      <animateTransform attributeName="transform" type="rotate" values="0,70,200;360,70,200" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1100" y="40" width="50" height="50" fill="#58a6ff" rx="12">
+      <animateTransform attributeName="transform" type="rotate" values="0,1125,65;-360,1125,65" dur="15s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Floating particles -->
+  <g filter="url(#particleGlow)">
+    <circle cx="200" cy="120" r="3" fill="#58a6ff" opacity="0.6">
+      <animate attributeName="cy" values="120;110;120" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="200;210;200" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="60" r="2" fill="#a371f7" opacity="0.5">
+      <animate attributeName="cy" values="60;50;60" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="200" r="2.5" fill="#f78166" opacity="0.5">
+      <animate attributeName="cy" values="200;190;200" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="90" r="2" fill="#58a6ff" opacity="0.5">
+      <animate attributeName="cy" values="90;80;90" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="160" r="3" fill="#a371f7" opacity="0.6">
+      <animate attributeName="cy" values="160;150;160" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="220" r="2" fill="#f78166" opacity="0.4">
+      <animate attributeName="cy" values="220;210;220" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="30" r="2.5" fill="#58a6ff" opacity="0.5">
+      <animate attributeName="cy" values="30;20;30" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="100" r="2" fill="#a371f7" opacity="0.4">
+      <animate attributeName="cy" values="100;90;100" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Central key/certificate icon with animation -->
+  <g transform="translate(120, 140)">
+    <!-- Key shape -->
+    <g class="key-icon" style="animation: float 3s ease-in-out infinite;">
+      <!-- Key bow (circle) -->
+      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#titleGradient)" stroke-width="3" filter="drop-shadow(0 0 10px rgba(88,166,255,0.5))">
+        <animate attributeName="stroke-dashoffset" values="0;150;0" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Key blade -->
+      <rect x="0" y="-3" width="45" height="6" rx="3" fill="url(#titleGradient)" filter="drop-shadow(0 0 8px rgba(163,113,247,0.5))"/>
+      <!-- Key teeth -->
+      <rect x="30" y="-8" width="4" height="16" rx="2" fill="url(#titleGradient)"/>
+      <rect x="38" y="-3" width="4" height="6" rx="2" fill="url(#titleGradient)"/>
+      <rect x="42" y="-8" width="3" height="16" rx="1.5" fill="url(#titleGradient)"/>
+    </g>
+    
+    <!-- Rotating shield behind key -->
+    <g style="animation: rotate 20s linear infinite; transform-origin: center;">
+      <path d="M0,-35 L25,-15 L25,25 L0,40 L-25,25 L-25,-15 Z" fill="none" stroke="rgba(88,166,255,0.3)" stroke-width="2" stroke-dasharray="10,5">
+        <animate attributeName="stroke-dashoffset" values="0;30;0" dur="2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0,-28 L20,-10 L20,20 L0,32 L-20,20 L-20,-10 Z" fill="rgba(163,113,247,0.1)"/>
+    </g>
+  </g>
+
+  <!-- Title -->
+  <text x="200" y="105" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', 'Monospace'" font-size="42" font-weight="700" fill="url(#titleGradient)" letter-spacing="0.5px">
+    Awesome PKI
+  </text>
+
+  <!-- Subtitle -->
+  <text x="200" y="150" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', 'Monospace'" font-size="16" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    Public Key Infrastructure & Certificate Authority Ecosystem
+  </text>
+
+  <!-- Badge row -->
+  <g transform="translate(200, 175)">
+    <!-- Awesome badge -->
+    <rect x="0" y="0" width="110" height="26" rx="13" fill="rgba(163,113,247,0.2)" stroke="#a371f7" stroke-width="1"/>
+    <text x="55" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#a371f7">Awesome List</text>
+    
+    <!-- Curated badge -->
+    <rect x="120" y="0" width="100" height="26" rx="13" fill="rgba(88,166,255,0.2)" stroke="#58a6ff" stroke-width="1"/>
+    <text x="170" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#58a6ff">Curated</text>
+    
+    <!-- Open Source badge -->
+    <rect x="230" y="0" width="130" height="26" rx="13" fill="rgba(247,129,102,0.2)" stroke="#f78166" stroke-width="1"/>
+    <text x="295" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#f78166">Open Source First</text>
+    
+    <!-- Updated badge -->
+    <rect x="370" y="0" width="140" height="26" rx="13" fill="rgba(63,185,80,0.2)" stroke="#3fb950" stroke-width="1"/>
+    <text x="440" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#3fb950">Updated Dec 2026</text>
+  </g>
+
+  <!-- Animated connection lines (representing PKI trust chain) -->
+  <g stroke="rgba(88,166,255,0.2)" stroke-width="1.5" fill="none" stroke-dasharray="8,4">
+    <path d="M200,220 Q300,180 400,220">
+      <animate attributeName="stroke-dashoffset" values="0;24;0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M400,220 Q500,260 600,220">
+      <animate attributeName="stroke-dashoffset" values="12;36;12" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M600,220 Q700,180 800,220">
+      <animate attributeName="stroke-dashoffset" values="6;30;6" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M800,220 Q900,260 1000,220">
+      <animate attributeName="stroke-dashoffset" values="18;42;18" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Small certificate icons on the connection lines -->
+  <g transform="translate(200, 220)">
+    <rect x="0" y="-12" width="16" height="12" rx="2" fill="rgba(88,166,255,0.3)" stroke="#58a6ff" stroke-width="1">
+      <animate attributeName="y" values="-12;-20;-12" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(400, 220)">
+    <rect x="0" y="-12" width="16" height="12" rx="2" fill="rgba(163,113,247,0.3)" stroke="#a371f7" stroke-width="1">
+      <animate attributeName="y" values="-12;-22;-12" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(600, 220)">
+    <rect x="0" y="-12" width="16" height="12" rx="2" fill="rgba(247,129,102,0.3)" stroke="#f78166" stroke-width="1">
+      <animate attributeName="y" values="-12;-18;-12" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(800, 220)">
+    <rect x="0" y="-12" width="16" height="12" rx="2" fill="rgba(88,166,255,0.3)" stroke="#58a6ff" stroke-width="1">
+      <animate attributeName="y" values="-12;-20;-12" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(1000, 220)">
+    <rect x="0" y="-12" width="16" height="12" rx="2" fill="rgba(163,113,247,0.3)" stroke="#a371f7" stroke-width="1">
+      <animate attributeName="y" values="-12;-22;-12" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Bottom accent line -->
+  <line x1="200" y1="255" x2="1000" y2="255" stroke="url(#titleGradient)" stroke-width="2" opacity="0.5">
+    <animate attributeName="x1" values="200;180;200" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1000;1020;1000" dur="4s" repeatCount="indefinite"/>
+  </line>
+</svg>
