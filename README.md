@@ -48,9 +48,9 @@ The **PKI & Certificate Lifecycle Management market** is estimated at **$4.2B–
 
 ## Open-Source GitHub Projects 🌟
 
-Sorted by GitHub stars (descending). Each badge links to the project's stargazers page.
+Sorted by GitHub_Stars (descending). Each badge links to the project's stargazers page.
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | **[CFSSL (Cloudflare)](https://github.com/cloudflare/cfssl)** | [![Stars](https://img.shields.io/github/stars/cloudflare/cfssl?style=social&color=white)](https://github.com/cloudflare/cfssl/stargazers) | BSD-2-Clause | Cloudflare's PKI/TLS toolkit for certificate signing, verification, and bundling. Lighter than step-ca or EJBCA; useful as a signing library rather than a full CA platform. ⚡ |
 | **[step-ca (Smallstep)](https://github.com/smallstep/certificates)** | [![Stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers) | Apache 2.0 | Modern, open-source online certificate authority designed for **automated certificate management**. Provides a lightweight, horizontally scalable CA with ACME support, automated renewal via the step CLI and Go SDK, SSH certificate issuance, and single-command certificate generation (`step ca certificate`). Ranked #2 in independent 2026 PKI software comparisons (7.5/10). **Best for**: internal PKI, zero-trust mTLS, and teams wanting automated certificate lifecycle without enterprise CLM overhead. 🚀 |
@@ -63,7 +63,7 @@ Sorted by GitHub stars (descending). Each badge links to the project's stargazer
 
 ### Additional Strong Open-Source Options ➕
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | **[Vault PKI (HashiCorp)](https://github.com/hashicorp/vault)** | [![Stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers) | BSL-1.0 | HashiCorp Vault's built-in PKI secrets engine. Issues dynamic X.509 certificates with TTL-based lease, supports root/intermediate CAs, ACME, and CRL/OCSP. Excellent for teams already using Vault for secrets management. 🔐 |
 | **[Smallstep CLI](https://github.com/smallstep/cli)** | [![Stars](https://img.shields.io/github/stars/smallstep/cli?style=social&color=white)](https://github.com/smallstep/cli/stargazers) | Apache 2.0 | Command-line companion to step-ca for certificate lifecycle management (issuance, renewal, revocation, SSH certificates, ACME client). The primary interface for operating step-ca in production. 💻 |
@@ -91,7 +91,7 @@ Sorted by GitHub stars (descending). Each badge links to the project's stargazer
 
 1. **Fork** the repo.
 2. **Add/edit** entries in `README.md` (follow existing format).
-3. **Include**: name, link, 1–2 sentence description, pricing (SaaS), free tier/trial details, company size, license (OSS), stars (OSS), and whether it's SaaS or open-source.
+3. **Include**: name, link, 1–2 sentence description, pricing (SaaS), free tier/trial details, company size, license (OSS), GitHub_Stars (OSS), and whether it's SaaS or open-source.
 4. **Submit PR** with a short explanation.
 
 Star the repo ⭐ if you find it useful!
