@@ -109,6 +109,19 @@ Star the repo ⭐ if you find it useful!
 
 ---
 
+## Support ❤️
+
+If you find this curated list helpful, please consider supporting it:
+
+- ⭐ **Star** this repository to show your appreciation
+- 🍴 **Fork** it to create your own customized version
+- 📢 **Share** it with colleagues and on social media
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every contribution helps maintain and improve this resource
+
+Thank you for being part of the PKI community! Together, we make certificate management more accessible and transparent. 🙏
+
+---
+
 ## Star History 📈
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Public-Key-Infrastructure-PKI&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Public-Key-Infrastructure-PKI&type=date&legend=top-left)
